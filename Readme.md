@@ -38,8 +38,8 @@ The required data and pre-trained weights can be downloaded from the links below
 | Resource | Description | Download Link |
 | :--- | :--- | :--- |
 | **Model Weights** | Pre-trained `.pth` files for various backbones | [Google Drive Link](https://drive.google.com/drive/folders/10ovcWejiyhddBpYPZrTdv-Xv-nlOw5Bq?usp=drive_link) |
-| **Manual Keyframes** | Ground truth keyframe data (CSV) | [Google Drive Link](ADD_LINK_HERE) |
-| **Videos Cropped** | Pre-processed sign language video dataset | [Google Drive Link](ADD_LINK_HERE) |
+| **Manual Keyframes** | Ground truth keyframe data (CSV) | [Google Drive Link](https://drive.google.com/drive/folders/1i4xkspSLaNkS1c5FylGGiXrlYYwdVKYS?usp=sharing) |
+| **Videos Cropped** | Pre-processed sign language video dataset | [Google Drive Link](https://drive.google.com/drive/folders/107N3apNDEJWu_6R5LZ37TiQXdxM8sEUO?usp=sharing) |
 
 > [!NOTE]
 > Place the downloaded `Videos_Cropped` folder in the root directory and ensure `Manually_Extracted_keyframes.csv` is also in the root or correctly pointed to in `train.py`.
