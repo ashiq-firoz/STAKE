@@ -37,7 +37,7 @@ The required data and pre-trained weights can be downloaded from the links below
 
 | Resource | Description | Download Link |
 | :--- | :--- | :--- |
-| **Model Weights** | Pre-trained `.pth` files for various backbones | [Google Drive Link](ADD_LINK_HERE) |
+| **Model Weights** | Pre-trained `.pth` files for various backbones | [Google Drive Link]((https://drive.google.com/drive/folders/10ovcWejiyhddBpYPZrTdv-Xv-nlOw5Bq?usp=drive_link)) |
 | **Manual Keyframes** | Ground truth keyframe data (CSV) | [Google Drive Link](ADD_LINK_HERE) |
 | **Videos Cropped** | Pre-processed sign language video dataset | [Google Drive Link](ADD_LINK_HERE) |
 
